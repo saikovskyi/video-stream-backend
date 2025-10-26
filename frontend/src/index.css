@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(-45deg,
+      hsl(0, 60%, 75%),
+      hsl(30, 60%, 75%),
+      hsl(55, 60%, 75%),
+      hsl(120, 40%, 70%),
+      hsl(190, 50%, 75%),
+      hsl(220, 45%, 75%),
+      hsl(280, 40%, 75%));
+  background-size: 600% 600%;
+  animation: rainbowWaves 25s ease-in-out infinite alternate;
+}
+
+@keyframes rainbowWaves {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  25% {
+    background-position: 50% 0%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  75% {
+    background-position: 50% 100%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
